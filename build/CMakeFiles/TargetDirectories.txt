@@ -1,3 +1,0 @@
-C:/code/netol/ORM/build/CMakeFiles/my_app.dir
-C:/code/netol/ORM/build/CMakeFiles/edit_cache.dir
-C:/code/netol/ORM/build/CMakeFiles/rebuild_cache.dir
