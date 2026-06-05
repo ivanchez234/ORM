@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/code/netol/ORM/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DBOOST_ATOMIC_NO_LIB -DBOOST_ATOMIC_STATIC_LINK -DBOOST_CHRONO_NO_LIB -DBOOST_CHRONO_STATIC_LINK -DBOOST_CONTAINER_NO_LIB -DBOOST_CONTAINER_STATIC_LINK -DBOOST_DATE_TIME_NO_LIB -DBOOST_DATE_TIME_STATIC_LINK -DBOOST_FILESYSTEM_DYN_LINK=1 -DBOOST_FILESYSTEM_NO_LIB -DBOOST_THREAD_DYN_LINK -DBOOST_THREAD_NO_LIB -DBOOST_THREAD_USE_DLL -D_WIN32_WINNT=0x0A00  -g -std=gnu++17 -o CMakeFiles\\my_app.dir\\main.cpp.obj -c C:\\code\\netol\\ORM\\main.cpp",
+  "file": "C:/code/netol/ORM/main.cpp",
+  "output": "CMakeFiles/my_app.dir/main.cpp.obj"
+}
+]
